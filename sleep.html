@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<head>
+    <title>Hellooo!!</title>
+</head>
+<body> 
+    <h1 id="question">can u click buttons???</h1> 
+    <p id="p1"> press one of the three buttons</p>
+    <p id="p2"> try to click buttons multiple times too</p>
+    <button onclick="agree()">Yes</button>
+    <button onclick="disagree()">No</button>
+    <button onclick="unsure()">Maybe</button>
+    <script>
+        let clickCount = 0;
+        let clickk =0;
+        let clickki =0;
+        function agree() {
+            clickk ++;
+            if (clickk===1)
+            document.getElementById("question").innerText="Yaay";
+   
+            if (clickk ===2) 
+            {document.getElementById("question").innerText=";-;;;;"
+            document.getElementById("p1").innerText="this is lwk so much thoo im fr gonna forget lahat ng nalaman ko dito"
+            document.getElementById("p2").innerText="lwk dk if i continue ;-;"}
+            if (clickk ===3)
+            {document.getElementById("p1").innerText="i actually tried this ngayon just for fun and to see if it's for me cuz isa sa mga career na napili ko dati is sumn related to programming, etc."
+             document.getElementById("question").innerText="soooo.."
+             document.getElementById("p2").innerText="not saying susuko ako pero i lwk don't see this being a hobby of mine ;-;"
+        
+            }}
+        function disagree() {
+            
+        clickki ++;
+        if (clickki === 1)
+        document.getElementById("question").innerText="ik u can";
+   
+        if (clickki === 2)
+        {document.getElementById("question").innerText="sigeh."
+    document.getElementById("p1").innerText="click maybe 2x tho"
+    document.getElementById("p2").innerText=".."}}
+         
+        function unsure() {
+            clickCount++;
+            if (clickCount % 2 === 0) 
+            {document.getElementById("question").innerText="tada";
+               let randomColor = "#" + Math.floor(Math.random() * 16777215).toString(16);
+               document.body.style.backgroundColor = randomColor;
+                document.getElementById("p2").innerText="colors hehe";
+                document.getElementById("p1").innerText="keep going twicee";
+            if (clickCount === 8) 
+            {document.getElementById("question").innerText="warning";
+                document.getElementById("p2").innerText="jumpscare if u click 10 more times";
+                document.getElementById("p1").innerText="...";}
+            if (clickCount === 16)
+            {document.body.style.backgroundColor = "black";}
+            if (clickCount === 18) 
+            {document.getElementById("question").innerText="js kidding";
+                document.getElementById("p2").innerText="or u can keep clicking 2x for coloooors";
+                document.getElementById("p1").innerText="u should sleep now";}
+            if (clickCount === 32) 
+            {document.getElementById("question").innerText="u still clicking??";
+                document.getElementById("p2").innerText="u can continue if u want :p";
+                document.getElementById("p1").innerText="i put this js incase u choose to keep clicking hehe";}
+            if (clickCount === 52) 
+            {document.getElementById("question").innerText="hm... andito ka pa?";
+                document.getElementById("p2").innerText="i hoped to make this more fun like some moving stuffs and js more interesting but ehhh i don't think i'm ready to take this seriously for now.. takes waaay too long ;-;";
+                document.getElementById("p1").innerText="suuuper simple stuff ik hehe";}
+            if (clickCount === 54) 
+            {document.getElementById("question").innerText="oke byebye";
+                document.getElementById("p2").innerText="u can still click";
+                document.getElementById("p1").innerText="if u want...";}
+            if (clickCount === 124) 
+            {document.getElementById("question").innerText="it's kinda relaxing noh, seeing colors especially if u listen to calming music";
+                document.getElementById("p2").innerText="anyways if naabutan mo to... maglalagay pa ako ng message 1000 clicks away ";
+                document.getElementById("p1").innerText="this could make me fall asleep tbh";}
+            if (clickCount === 130) 
+            {document.getElementById("question").innerText="joke lang ofc";
+                document.getElementById("p2").innerText="or u can keep pressing if it makes u sleepy hehe";
+                document.getElementById("p1").innerText="u should sleep tho";}
+                if (clickCount === 300) 
+            {document.getElementById("question").innerText="!";
+                document.getElementById("p2").innerText="welcome to the 300th click count btw";
+                document.getElementById("p1").innerText="now.. no way u reach this, pero if u do, i'm happy hehehe.. hope the journey made u sleepy or sumn.. last message na yung next 2 clicks fr";}
+                if (clickCount === 302) 
+            {document.getElementById("question").innerText="so...";
+                document.getElementById("p2").innerText="anyways tho if u manage to reach this point somehow, hope u actually feel sleepy now... oh and actual last message pala if u click 10 more times js to end the plot hehe my bad :p";
+                document.getElementById("p1").innerText="this was lwk fun pero this might be my last project, wish i couldve spent moooore more time to make this even better pero... tinamad ako hehe ;-;";}
+            if (clickCount === 304)
+            {document.body.style.backgroundColor = "pink";}
+            if (clickCount === 306)
+            {document.body.style.backgroundColor = "blue";}
+            if (clickCount === 308)
+            {document.body.style.backgroundColor = "purple";}
+            if (clickCount === 310)
+            {document.body.style.backgroundColor = "violet";}
+            if (clickCount === 312)
+            {document.body.style.backgroundColor = "white";
+            document.getElementById("question").innerText="byebye:P";
+                document.getElementById("p2").innerText="sooo i hope it makes u sleepy too para hindi naman sayang sa oras.. tho i admit.. maybe sayang parin yan if umabot ka dito bcuz that might take a couple of secs or mins hehe surisuri..  ANDDD ofc, thank you if u agree to test this out. :)"
+                document.getElementById("p1").innerText="it's 11:48PM rn, the time i finish this code, unuploaded pa and oh I am defo sleepy na hehe..";}
+
+
+            }}
+    </script>
+</body>
